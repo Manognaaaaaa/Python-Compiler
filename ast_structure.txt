@@ -1,0 +1,38 @@
+Abstract Syntax Tree Structure:
+
+└── Program
+    └── StmtList
+        ├── Stmt
+        │   ├── Decl
+        │   │   ├── Type
+        │   │   │   └── Token(INT: int)
+        │   │   └── Token(ID: a)
+        │   └── Token(SEMICOLON: ;)
+        ├── Stmt
+        │   ├── Decl
+        │   │   ├── Type
+        │   │   │   └── Token(INT: int)
+        │   │   └── Token(ID: b)
+        │   └── Token(SEMICOLON: ;)
+        ├── Stmt
+        │   ├── Assign
+        │   │   ├── Token(ID: a)
+        │   │   ├── Token(ASSIGN: =)
+        │   │   └── Factor
+        │   │       └── Token(INT_LIT: 10)
+        │   └── Token(SEMICOLON: ;)
+        ├── Stmt
+        │   ├── Assign
+        │   │   ├── Token(ID: a)
+        │   │   ├── Token(ASSIGN: =)
+        │   │   └── Factor
+        │   │       └── Token(INT_LIT: 20)
+        │   └── Token(SEMICOLON: ;)
+        └── Stmt
+            ├── PrintStmt
+            │   ├── Token(PRINT: print)
+            │   ├── Token(LPAREN: ()
+            │   ├── Factor
+            │   │   └── Token(ID: a)
+            │   └── Token(RPAREN: ))
+            └── Token(SEMICOLON: ;)
